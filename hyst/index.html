@@ -31,7 +31,7 @@ fill.style.width=(answers.length/qs.length*100)+'%';count.textContent=answers.le
 list.replaceChildren();feedback.textContent='';
 if(!answers.length&&!priorities.length){status.textContent='Responda las preguntas para comenzar.';var initial=document.createElement('li');initial.className='empty';initial.textContent='Aún no hay prioridades seleccionadas.';list.appendChild(initial);summary='';}
 else{
-status.textContent=answers.length+' de '+qs.length+' respondidas · '+areas.length+' áreas para profundizar';
+status.textContent=answers.length+' de '+qs.length+' respondidas · '+areas.length+(areas.length===1?' área para profundizar':' áreas para profundizar');
 areas.forEach(function(a){line(a.label,a.answer);});
 if(priorities.length){line('Iniciativas gremiales elegidas',priorities.join(' · '));}
 if(!areas.length&&!priorities.length){line('Sin brechas identificadas en las respuestas actuales','Puede seleccionar iniciativas gremiales o completar las preguntas pendientes.');}
